@@ -1,0 +1,18 @@
+=== About Me ===
+Name: Soumallaya Mukherjee(GitHub: smukherjee-07)
+Background: 2nd-year CSE (AI & ML) student at VIT Bhopal. I've done some frontend work on team projects and I'm still exploring design.
+Design Interests: Minimalist UI/UX, clean typography, and playful product design that solves small, overlooked problems.
+Inspirations: Muji for simple, useful everyday objects; Dieter Rams for his "less, but better" approach; and Duolingo for giving a simple product a fun personality.
+
+=== My Product Discovery ===
+1. The What: My Object
+A table wedge: a proper replacement for the folded paper stuffed under a wobbly table leg.
+
+2. The Why: Its Purpose
+A wobbly table shakes your laptop, spills your tea and ruins your handwriting. We usually fix it with folded paper or cardboard, which slips out, gets crushed or is swept away.
+
+3. The Who: Its Audience
+Students in classrooms, libraries and hostel messes, plus people who work from cafés and food stalls with uneven tables or floors.
+
+4. The Wow: Its USP
+A keychain-sized stack of thin, snap-together layers. Add or remove layers to fit any gap. A grippy base keeps it in place, and a bright tab reminds you to take it with you. A later app could use a phone's tilt sensor to suggest how many layers you need.
